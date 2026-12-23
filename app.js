@@ -2,20 +2,26 @@
 const projects = {
   eeg: { 
     title: 'EEG-Based Motor Imagery Classification', 
-    details: ['Preprocesses multichannel EEG signals with MNE, including 8–30 Hz bandpass filtering, epoching, normalization, and artifact handling.', 'Extracts discriminative spatial features with Common Spatial Patterns (CSP).', 'Evaluates Logistic Regression, SVM, and Random Forest classifiers using accuracy, precision, recall, F1 score, and confusion matrices.'], 
-    tech: 'Python, MNE, signal processing, machine learning, Common Spatial Patterns' },
+    details: ['Preprocesses multichannel EEG signals with MNE, including 8–30 Hz bandpass filtering, epoching, normalization, and artifact handling.',
+      'Extracts discriminative spatial features with Common Spatial Patterns (CSP).',
+      'Evaluates Logistic Regression, SVM, and Random Forest classifiers using accuracy, precision, recall, F1 score, and confusion matrices.'
+    ], 
+    tech: 'Python, MNE, signal processing, machine learning, Common Spatial Patterns',
     images: [],
+  },
 
   components: { 
     title: 'Mechanical Engineering Components & Machine Elements Reference Database', 
-    details: ['Researches and documents component functions, materials, manufacturing processes, failure modes, applications, and relevant engineering standards.', 'Uses Excel Tables, data validation, filtering, conditional formatting, and categorization to create a searchable reference for mechanical-component selection and design.'], 
-    tech: 'Microsoft Excel, data validation, technical research, mechanical design' },
+    details: ['Researches and documents component functions, materials, manufacturing processes, failure modes, applications, and relevant engineering standards.', 
+      'Uses Excel Tables, data validation, filtering, conditional formatting, and categorization to create a searchable reference for mechanical-component selection and design.'], 
+    tech: 'Microsoft Excel, data validation, technical research, mechanical design',
     images: [],
+  },
 
   cargo: { 
     title: 'Three-Directional Access Cargo Carrier Design - ME009', 
     details: ['Designed components and CAD assembly of cargo carrier of over 12 unique components, including folding panels, hinge mechanisms, and a spring-loaded locking system.', 'Developed the bill of materials and detailed component breakdown to support assembly and manufacturability.', 'Collaborated with a four-person student team to evaluate concepts and develop a three-way flat-fold design that met dimensional, accessibility, and stowage requirements.'], 
-    tech: 'SOLIDWORKS, CAD assembly, bill of materials, mechanical design' },
+    tech: 'SOLIDWORKS, CAD assembly, bill of materials, mechanical design',
     images: [
   {
     src: './images/cargo/CAD-Expanded.jpg',
@@ -30,11 +36,12 @@ const projects = {
     description: 'Bill of Materials of Cargo assembly with exploded view'
   }
 ],
-    
+},
+
   compression: { 
     title: '3-D Compression Mold Design - Laksari Lab @ UCR', 
     details: ['Designed a 3-component SolidWorks compression mold assembly; fabricated the design using additive manufacturing to support the preparation and mechanical testing of agar-based soft-tissue mimics', 'Conducted approximately 40 experimental iterations of agar-based soft tissue mimics, varying material compositions of distilled water, glycerol, agar-agar, and cellulose to tune specimen stiffness for biomechanical testing'], 
-    tech: 'SOLIDWORKS, CAD assembly, bill of materials, mechanical design' },
+    tech: 'SOLIDWORKS, CAD assembly, bill of materials, mechanical design',
     images: [
   {
     src: './images/compression/compressionmold_cad.png',
@@ -53,11 +60,12 @@ const projects = {
     description: 'CAD model of Compression Mold: Demolding Top'
   }
 ],
+},
 
 v6engine: { 
     title: 'CAD Model Assembly of V6 Engine - Highlander FSAE (Chassis)', 
     details: ['Modeled and assembled an interactive V6 using Solidworks CAD'], 
-    tech: 'SOLIDWORKS, CAD Assembly, mechanical design' },
+    tech: 'SOLIDWORKS, CAD Assembly, mechanical design',
     images: [
   {
     src: './images/v6engine/v6isometric.png',
@@ -76,6 +84,7 @@ v6engine: {
     description: 'Top View'
   }
 ]
+},
 };
 
 //Section for pages
@@ -99,7 +108,7 @@ const pages = {
   <article class="entry"><h3>Co-Founder, Co-President — Reverse Engineering Club</h3><p>Co-founded and led a student engineering club, organizing weekly hands-on activities and mentoring 20+ students in mechanical design and reverse engineering. Supported VEX robotics, RADAR-system, and wind-turbine projects while coordinating resources and hardware procurement.</p><span class="meta">September 2022 – June 2025 · San Diego, California</span></article>
   <article class="entry"><h3>Co-Founder, Volunteer — Ekal Tree San Diego</h3><p>Co-founded a community initiative for fruit collection and sales, built a website to improve marketing and accessibility, and raised and donated over $10,000 for education in underserved areas. Achieved a 75%+ repeat-customer rate and built relationships with local growers and charitable organizations.</p><span class="meta">November 2021 – June 2025 · San Diego, California</span></article>
   <article class="entry"><h3>Instructor — Black Belt USA</h3><p>Led instruction for 30+ students per day, managed belt testing and studio operations, and provided 100+ hours of coaching. Competed in tournaments and mentored athletes to develop performance and competitive mindset.</p><span class="meta">September 2020 – September 2024 · Poway, California</span></article>`,
-  '/contact': () => `<h1>Contact</h1><p>I’m always glad to connect!</p><ul class="list"><li><a href="mailto:arinjay.bhosale@outlook.com">arinjay.bhosale@outlook.com</a></li><li><a href="https://www.linkedin.com/in/arinjay-bhosale/" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://github.com/ArinjayBhosale" target="_blank" rel="noreferrer">GitHub</a></li></ul><</p>`
+  '/contact': () => `<h1>Contact</h1><p>I’m always glad to connect!</p><ul class="list"><li><a href="mailto:arinjay.bhosale@outlook.com">arinjay.bhosale@outlook.com</a></li><li><a href="https://www.linkedin.com/in/arinjay-bhosale/" target="_blank" rel="noreferrer">LinkedIn</a></li><li><a href="https://github.com/ArinjayBhosale" target="_blank" rel="noreferrer">GitHub</a></li></ul>`
 };
 
 //Reusable Slideshow for Images
@@ -227,6 +236,7 @@ function projectPage(slug) {
     </article>
   `;
 }
+
 function notFound() { return `<h1>Page not found</h1><p><a href="#/">Return home</a></p>`; }
 function render() {
   const path = location.hash.slice(1) || '/';
