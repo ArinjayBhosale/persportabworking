@@ -41,7 +41,7 @@ const projects = {
   compression: { 
     title: '3-D Compression Mold Design - Laksari Lab @ UCR', 
     details: ['Designed a 3-component SolidWorks compression mold assembly; fabricated the design using additive manufacturing to support the preparation and mechanical testing of agar-based soft-tissue mimics', 'Conducted approximately 40 experimental iterations of agar-based soft tissue mimics, varying material compositions of distilled water, glycerol, agar-agar, and cellulose to tune specimen stiffness for biomechanical testing'], 
-    tech: 'SOLIDWORKS, CAD assembly, bill of materials, mechanical design',
+    tech: 'SOLIDWORKS, CAD assembly, mechanical design',
     images: [
   {
     src: './images/compression/compressionmold_cad.png',
@@ -85,7 +85,33 @@ v6engine: {
   }
 ]
 },
+
+bmes_air_mechanism: { 
+    title: 'Air-Delivery Mechanism of a Cell Stretching Device - BMES @ UCR', 
+    details: ['Designed a 3-component SolidWorks compression mold assembly; fabricated the design using additive manufacturing to support the preparation and mechanical testing of agar-based soft-tissue mimics', 'Conducted approximately 40 experimental iterations of agar-based soft tissue mimics, varying material compositions of distilled water, glycerol, agar-agar, and cellulose to tune specimen stiffness for biomechanical testing'], 
+    tech: 'SOLIDWORKS, Google Sheets (BOM/Component Tracking), CAD assembly, Mechanical design',
+    images: [
+  {
+    src: './images/compression/compressionmold_cad.png',
+    description: 'Complete 3-component compression mold assembly'
+  },
+  {
+    src: './images/compression/compressionmold_base.jpg',
+    description: 'CAD model of Compression Mold: Base'
+  },
+  {
+    src: './images/compression/compressionmold_wall.jpg',
+    description: 'CAD model of Compression Mold: Mold Wall'
+  },
+  {
+    src: './images/compression/compressionmold_top.jpg',
+    description: 'CAD model of Compression Mold: Demolding Top'
+  }
+],
+},
 };
+
+
 
 //Section for pages
 const pages = {
@@ -95,9 +121,15 @@ const pages = {
     <ul class="list"><li><a href="#/projects">View projects</a></li><li><a href="#/experience">Experience</a></li><li><a href="#/contact">Contact</a></li></ul>`,
   '/about': () => `
     <h1>About</h1><p>I am a mechanical engineering student at the University of California, Riverside with focuses in biomechanics, manufacturing, and mechanics in neuroscience.</p>
+
     <h2>Education</h2><article class="entry"><h3>University of California, Riverside</h3><p>B.S. Mechanical Engineering (Honors)</p><span class="meta">Fall 2025 – Fall 2028 · Junior standing · </span><span class="meta"> Relevant Coursework: Physics, Chemistry, Multivariable Calculus, Differential Equations, MATLAB (Linear Algebra), Solidworks</span></article>
+
     <h2>Technical skills</h2><ul class="list"><li>GD&amp;T</li><li>SOLIDWORKS (CAD, FEA)</li><li>Autodesk CAD</li><li> Programming: MATLAB, Python, MNE Python, R, C, Java</li><li>Adobe Illustrator/Photoshop</li><li>Microsoft Excel, Powerpoint, Word</li><li>Google Workspace</li></ul>
-    <h2>Certifications</h2><ul class="list"><li>Certified SOLIDWORKS Associate (CSWA), issued March 2026</li><li>MATLAB Onramp — MathWorks, issued October 2026</li><li> Intro to FEA with MATLAB — MathWorks, issued December 2026</li></ul>`,
+
+    <h2>Certifications</h2><ul class="list"><li>Certified SOLIDWORKS Associate (CSWA), issued March 2026</li><
+    li>MATLAB Onramp — MathWorks, issued October 2026</li>
+    <li> Intro to FEA with MATLAB — MathWorks, issued December 2026</li></ul>`,
+
   '/projects': () => `<h1>Projects</h1><p>Relevant Projects.</p>${Object.entries(projects).map(([slug,p]) => `<article class="entry"><h3><a href="#/projects/${slug}">${p.title}</a></h3><span class="tags">${p.tech}</span></article>`).join('')}`,
   '/experience': () => `<h1>Experience</h1><article class="entry"><h3>Your Role - Your Company</h3><p>Currently looking for my next role. Think I would be a good fit? Reach out!</p><span class="meta">Soon</span></article>
   <article class="entry"><h3>Undergraduate Researcher — Laksari Lab @ UCR</h3><p>Conducting biomechanical TBI research. Designed and additively manufactured a three-component SOLIDWORKS compression-mold assembly; completed approximately 40 agar-based soft-tissue-mimic iterations; and performed FEA mesh refinement, identifying an approximately 5% discrepancy between predicted and measured stiffness.</p><span class="meta">April 2026 – Present · Riverside, California</span></article>
